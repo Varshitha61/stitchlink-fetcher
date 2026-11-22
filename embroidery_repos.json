@@ -1,12 +1,12 @@
 [
   {
-    "fetchedAt": "2026-11-15T06:07:22.139Z",
+    "fetchedAt": "2026-11-22T06:25:38.153Z",
     "sourceUrl": "https://github.com/inkstitch/inkstitch",
     "metadata": {
       "name": "inkstitch",
       "owner": "inkstitch",
       "description": "Ink/Stitch: an Inkscape extension for machine embroidery design",
-      "stars": 1396,
+      "stars": 1402,
       "language": "Python",
       "lastUpdated": "2026-11-13T10:35:41Z",
       "license": {
@@ -15,8 +15,8 @@
         "url": "https://api.github.com/licenses/gpl-3.0"
       },
       "defaultBranch": "main",
-      "forks": 260,
-      "openIssues": 252,
+      "forks": 261,
+      "openIssues": 256,
       "homepage": "https://inkstitch.org"
     },
     "readme": {
@@ -5699,13 +5699,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-15T06:07:22.847Z",
+    "fetchedAt": "2026-11-22T06:25:38.884Z",
     "sourceUrl": "https://github.com/Embroidermodder/Embroidermodder",
     "metadata": {
       "name": "Embroidermodder",
       "owner": "Embroidermodder",
       "description": "Free machine embroidery software supporting a variety of formats.",
-      "stars": 641,
+      "stars": 642,
       "language": "C",
       "lastUpdated": "2026-10-07T02:09:23Z",
       "license": {
@@ -8476,7 +8476,7 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-15T06:07:23.639Z",
+    "fetchedAt": "2026-11-22T06:25:39.823Z",
     "sourceUrl": "https://github.com/CreativeInquiry/PEmbroider",
     "metadata": {
       "name": "PEmbroider",
@@ -10119,13 +10119,13 @@
     ]
   },
   {
-    "fetchedAt": "2026-11-15T06:07:24.158Z",
+    "fetchedAt": "2026-11-22T06:25:40.529Z",
     "sourceUrl": "https://github.com/F33RNI/OpenEmbroidery",
     "metadata": {
       "name": "OpenEmbroidery",
       "owner": "F33RNI",
       "description": "Open source embroidery machine project",
-      "stars": 127,
+      "stars": 128,
       "language": "C++",
       "lastUpdated": "2022-08-14T11:26:49Z",
       "license": {
