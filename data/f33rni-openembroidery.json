@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-11-22T06:25:40.529Z",
+  "fetchedAt": "2026-11-29T07:03:12.148Z",
   "sourceUrl": "https://github.com/F33RNI/OpenEmbroidery",
   "metadata": {
     "name": "OpenEmbroidery",
     "owner": "F33RNI",
     "description": "Open source embroidery machine project",
-    "stars": 128,
+    "stars": 130,
     "language": "C++",
     "lastUpdated": "2022-08-14T11:26:49Z",
     "license": {
